@@ -1,9 +1,10 @@
 import { Text, View, StyleSheet } from "react-native";
+import "../../global.css";
 
 export default function Index() {
   return (
     <View style={styles.container}>
-      <Text>Edit src/app/index.tsx to edit this screen.</Text>
+      <Text className="text-blue-500 text-4xl">Landing Screen</Text>
     </View>
   );
 }
